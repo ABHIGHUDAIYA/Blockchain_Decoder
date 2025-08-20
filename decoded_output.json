@@ -1,0 +1,534 @@
+{
+  "summary": {
+    "totalEventsDecoded": 43,
+    "eventTypeDistribution": {
+      "Transfer": 19,
+      "Burn": 1,
+      "Interacted": 1,
+      "Swapped": 2,
+      "Approval": 11,
+      "PointsUpdated": 1,
+      "Claim": 1,
+      "Mint": 1,
+      "BalanceTransfer": 2,
+      "EarlyExit": 1,
+      "FeeClaimed": 1,
+      "EthToTokenSwap": 1,
+      "Interaction": 1
+    },
+    "protocolsIdentified": {
+      "token": [
+        "USD Coin (USDC)",
+        "Tether USD (USDT)",
+        "StakeStone Ether (STONE)",
+        "Aave Interest Bearing USDC (aUSDC)",
+        "Wrapped BTC (WBTC)"
+      ],
+      "dex_aggregator": [
+        "1inch Router",
+        "ParaSwap Router",
+        "Odos Router"
+      ],
+      "dex": [
+        "Uniswap V3: Position Manager",
+        "CoW Swap Settlement"
+      ],
+      "system": [
+        "Permit2",
+        "MEV Bot Contract"
+      ]
+    }
+  },
+  "eventsByProtocol": {
+    "lending": [],
+    "dex": [
+      {
+        "transactionHash": "0x32ff485ded547a4e7f228569b76ae014260e4d8d9a6ea0e17739956c6c1bda10",
+        "protocol": "Uniswap V3: Position Manager",
+        "protocolType": "dex",
+        "decodedData": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23"
+        },
+        "humanReadable": "Transferred 0.0000 tokens to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0xccfea893b4e3e380c4d912a7c6496482075c08ccd8bab6b5b2ed4a6fba56bc67",
+        "protocol": "CoW Swap Settlement",
+        "protocolType": "dex",
+        "decodedData": {
+          "sender": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "token": "0x5accc90436492f24e6af278569691e2c942a676d"
+        },
+        "humanReadable": "An unformatted 'Interaction' event occurred on CoW Swap Settlement."
+      }
+    ],
+    "system": [
+      {
+        "transactionHash": "0x979c32abe601b217c18ecd9ab3332c1c17201e66b05a231016aa4d3b34c6b386",
+        "protocol": "Permit2",
+        "protocolType": "system",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "token": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "spender": "0x66a9893cc07d91d95644aedd05d03f95e1dba8af",
+          "amount": "1461501637330902918203684832716283019655932542975",
+          "expiration": "1741971398"
+        },
+        "humanReadable": "Approved 0x66a9... to spend 0.0000 tokens"
+      },
+      {
+        "transactionHash": "0x3b8015429dd454d344f0b9558e4d9dc823c8f2179a339b617475bccecf736326",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23"
+        },
+        "humanReadable": "Transferred 0.0000 tokens to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x3b8015429dd454d344f0b9558e4d9dc823c8f2179a339b617475bccecf736326",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "recipient": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "usdcAmount": "3511",
+          "referralAmount": "1"
+        },
+        "humanReadable": "An unformatted 'FeeClaimed' event occurred on MEV Bot Contract."
+      },
+      {
+        "transactionHash": "0xcf142edd7a88c6f492d8c87a12e21c40630c5c85bbb332211c222c8039c02de9",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "2732001358771917"
+        },
+        "humanReadable": "Transferred 0.0027 tokens to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0xcf142edd7a88c6f492d8c87a12e21c40630c5c85bbb332211c222c8039c02de9",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "user": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "token": "0x0000000000000000000000000000000000000000",
+          "ethAmount": "3000000000000000",
+          "tokenAmount": "2732001358771917"
+        },
+        "humanReadable": "An unformatted 'EthToTokenSwap' event occurred on MEV Bot Contract."
+      },
+      {
+        "transactionHash": "0x108c6e5935302710192d1f17b77d956b434a3af1bd02ff253612e31c135d992c",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0x858646372cc42e1a627fce94aa7a7033e7cf075a",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0x8586... to spend maximum tokens"
+      },
+      {
+        "transactionHash": "0xe1d15a5b4d04d135c28bf20ab57bedb835fe2e35cac49a53ba4d1033bb3cf9bf",
+        "protocol": "MEV Bot Contract",
+        "protocolType": "system",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x0fe4f44bee93503346a3ac9ee5a26b130a5796d6",
+          "value": "2732001358771917"
+        },
+        "humanReadable": "Transferred 0.0027 tokens to 0x0fe4..."
+      }
+    ],
+    "token": [
+      {
+        "transactionHash": "0x9ee0c523f0b9f856cb1d75dc62075be0d0e6d83ffaf3cd1627e6e49c3e734f7a",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x16786ffbd087684b0c09d6e66f91c71c7d722365",
+          "value": "750000000"
+        },
+        "humanReadable": "Transferred 750.0000 USDC to 0x1678..."
+      },
+      {
+        "transactionHash": "0x8f7d6df8be8d97c79c094f19485202a808b5b5a85d93d757e06889eec3f2942a",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "burner": "0xc4922d64a24675e16e1586e3e3aa56c06fabe907",
+          "amount": "1001000000"
+        },
+        "humanReadable": "An unformatted 'Burn' event occurred on USD Coin (USDC)."
+      },
+      {
+        "transactionHash": "0x8f7d6df8be8d97c79c094f19485202a808b5b5a85d93d757e06889eec3f2942a",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "1001000000"
+        },
+        "humanReadable": "Transferred 1001.0000 USDC to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x2a606de573ba9f728cbf943867cbada80f72505b46a84e88a604e281a94fd105",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xf2614a233c7c3e7f08b1f887ba133a13f1eb2c55",
+          "value": "450000000"
+        },
+        "humanReadable": "Approved 0xf261... to spend 450.0000 USDC"
+      },
+      {
+        "transactionHash": "0xd9f0bbed03b38c3d2ffaae0588d3ef7934da2267aa481a7cf23c111ca703ab2a",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0xf2614a233c7c3e7f08b1f887ba133a13f1eb2c55",
+          "value": "450000000"
+        },
+        "humanReadable": "Transferred 450.0000 USDC to 0xf261..."
+      },
+      {
+        "transactionHash": "0xd9f0bbed03b38c3d2ffaae0588d3ef7934da2267aa481a7cf23c111ca703ab2a",
+        "protocol": "Tether USD (USDT)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xf2614a233c7c3e7f08b1f887ba133a13f1eb2c55",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "450167866"
+        },
+        "humanReadable": "Transferred 450.1679 USDT to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x3df7b6368e9916ae7d955f4bcc5d77583cc27280e30366ea8bc0d1722bcf47bc",
+        "protocol": "Tether USD (USDT)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0xc364... to spend maximum USDT"
+      },
+      {
+        "transactionHash": "0x61f69cb432e958f17af5e9df8daaecde59401547b5f7f6e83533b77522adfbf5",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0xc364... to spend maximum USDC"
+      },
+      {
+        "transactionHash": "0x32ff485ded547a4e7f228569b76ae014260e4d8d9a6ea0e17739956c6c1bda10",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+          "value": "456746479"
+        },
+        "humanReadable": "Transferred 456.7465 USDC to 0x3416..."
+      },
+      {
+        "transactionHash": "0x32ff485ded547a4e7f228569b76ae014260e4d8d9a6ea0e17739956c6c1bda10",
+        "protocol": "Tether USD (USDT)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+          "value": "450167866"
+        },
+        "humanReadable": "Transferred 450.1679 USDT to 0x3416..."
+      },
+      {
+        "transactionHash": "0x6faf78c38a18c5764901df22a818d4e3d3b488035e170d955f07c790faa05679",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "813653"
+        },
+        "humanReadable": "Transferred 0.8137 USDC to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x6faf78c38a18c5764901df22a818d4e3d3b488035e170d955f07c790faa05679",
+        "protocol": "Tether USD (USDT)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "908013673"
+        },
+        "humanReadable": "Transferred 908.0137 USDT to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0xb0c405eec8d9035ccc19bdab6839b35482d79ba2dccfec020a661707460f6ef5",
+        "protocol": "Tether USD (USDT)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xc92e8bdf79f0507f65a392b0ab4667716bfe0110",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0xc92e... to spend maximum USDT"
+      },
+      {
+        "transactionHash": "0xc8db44271726231dbdd53b890dede38804fc4e0c077c7daf49b8e9ee4ff3bef1",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0x8787... to spend maximum USDC"
+      },
+      {
+        "transactionHash": "0x5148f96188b87c274b0876cc5b7bf75c3457dcb2d53ed771aeb27645ac3f81a1",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
+          "value": "901000000"
+        },
+        "humanReadable": "Transferred 901.0000 USDC to 0x98c2..."
+      },
+      {
+        "transactionHash": "0x5148f96188b87c274b0876cc5b7bf75c3457dcb2d53ed771aeb27645ac3f81a1",
+        "protocol": "StakeStone Ether (STONE)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "901000000"
+        },
+        "humanReadable": "Transferred 0.0000 STONE to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x5148f96188b87c274b0876cc5b7bf75c3457dcb2d53ed771aeb27645ac3f81a1",
+        "protocol": "StakeStone Ether (STONE)",
+        "protocolType": "token",
+        "decodedData": {
+          "user": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "points": "901000000"
+        },
+        "humanReadable": "An unformatted 'PointsUpdated' event occurred on StakeStone Ether (STONE)."
+      },
+      {
+        "transactionHash": "0x5148f96188b87c274b0876cc5b7bf75c3457dcb2d53ed771aeb27645ac3f81a1",
+        "protocol": "Aave Interest Bearing USDC (aUSDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "recipient": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23"
+        },
+        "humanReadable": "An unformatted 'Claim' event occurred on Aave Interest Bearing USDC (aUSDC)."
+      },
+      {
+        "transactionHash": "0x5148f96188b87c274b0876cc5b7bf75c3457dcb2d53ed771aeb27645ac3f81a1",
+        "protocol": "Aave Interest Bearing USDC (aUSDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "caller": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "assets": "1090747291487504205616804533561090122054637222947",
+          "shares": "901000000"
+        },
+        "humanReadable": "An unformatted 'Mint' event occurred on Aave Interest Bearing USDC (aUSDC)."
+      },
+      {
+        "transactionHash": "0x94960c4a9c3b1b48a3d9378091da57047902b708e1da8c0d7c04a9e414655e0f",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xc21e4ebd1d92036cb467b53fe3258f219d909eb9",
+          "value": "48895900"
+        },
+        "humanReadable": "Approved 0xc21e... to spend 48.8959 USDC"
+      },
+      {
+        "transactionHash": "0x38aea875a7703921738c05a522298e1d60182b9381a83d4ca92f2d1cc136fae3",
+        "protocol": "Aave Interest Bearing USDC (aUSDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23"
+        },
+        "humanReadable": "An unformatted 'BalanceTransfer' event occurred on Aave Interest Bearing USDC (aUSDC)."
+      },
+      {
+        "transactionHash": "0x38aea875a7703921738c05a522298e1d60182b9381a83d4ca92f2d1cc136fae3",
+        "protocol": "StakeStone Ether (STONE)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x0000000000000000000000000000000000000000",
+          "value": "901000000"
+        },
+        "humanReadable": "Transferred 0.0000 STONE to 0x0000..."
+      },
+      {
+        "transactionHash": "0x38aea875a7703921738c05a522298e1d60182b9381a83d4ca92f2d1cc136fae3",
+        "protocol": "StakeStone Ether (STONE)",
+        "protocolType": "token",
+        "decodedData": {
+          "user": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "asset": "0x0000000000000000000000000000000035b42b40",
+          "amount": "4550637",
+          "fee": "1097557589222293378827385460"
+        },
+        "humanReadable": "An unformatted 'EarlyExit' event occurred on StakeStone Ether (STONE)."
+      },
+      {
+        "transactionHash": "0x38aea875a7703921738c05a522298e1d60182b9381a83d4ca92f2d1cc136fae3",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "905550637"
+        },
+        "humanReadable": "Transferred 905.5506 USDC to 0xbf0e..."
+      },
+      {
+        "transactionHash": "0x38aea875a7703921738c05a522298e1d60182b9381a83d4ca92f2d1cc136fae3",
+        "protocol": "Aave Interest Bearing USDC (aUSDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "1090747291487504205616804533561090122054637222947",
+          "index": "905550637"
+        },
+        "humanReadable": "An unformatted 'BalanceTransfer' event occurred on Aave Interest Bearing USDC (aUSDC)."
+      },
+      {
+        "transactionHash": "0xe47863731e54e43e27291fefae360bf108eb67eaaef3d03bd3361db2028d0dad",
+        "protocol": "Wrapped BTC (WBTC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0x0000... to spend maximum WBTC"
+      },
+      {
+        "transactionHash": "0xe9aa76153142c3267eb795cebc46c2299359f8b1bcef951762dea14228539118",
+        "protocol": "Wrapped BTC (WBTC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+          "value": "115792089237316195423570985008687907853269984665640564039457584007913129639935"
+        },
+        "humanReadable": "Approved 0x0000... to spend maximum WBTC"
+      },
+      {
+        "transactionHash": "0x979c32abe601b217c18ecd9ab3332c1c17201e66b05a231016aa4d3b34c6b386",
+        "protocol": "Wrapped BTC (WBTC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0xcbcdf9626bc03e24f779434178a73a0b4bad62ed",
+          "value": "50000"
+        },
+        "humanReadable": "Transferred 0.0005 WBTC to 0xcbcd..."
+      },
+      {
+        "transactionHash": "0x0069d2733f9ba2b9a290b4d91d5375ffc12334de4ca6fb55dd182f4f63f1e2f8",
+        "protocol": "Wrapped BTC (WBTC)",
+        "protocolType": "token",
+        "decodedData": {
+          "owner": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "spender": "0xac4c6e212a361c968f1725b4d055b47e63f80b75",
+          "value": "455919"
+        },
+        "humanReadable": "Approved 0xac4c... to spend 0.0046 WBTC"
+      },
+      {
+        "transactionHash": "0x289e59a29b29b6ea73bdc5e244a0bee599eabd7943a674f49fec517ef13689e3",
+        "protocol": "Wrapped BTC (WBTC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "to": "0x3ced11c610556e5292fbc2e75d68c3899098c14c",
+          "value": "455919"
+        },
+        "humanReadable": "Transferred 0.0046 WBTC to 0x3ced..."
+      },
+      {
+        "transactionHash": "0x289e59a29b29b6ea73bdc5e244a0bee599eabd7943a674f49fec517ef13689e3",
+        "protocol": "USD Coin (USDC)",
+        "protocolType": "token",
+        "decodedData": {
+          "from": "0x3ced11c610556e5292fbc2e75d68c3899098c14c",
+          "to": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "value": "467239850"
+        },
+        "humanReadable": "Transferred 467.2398 USDC to 0xbf0e..."
+      }
+    ],
+    "unknown": [],
+    "dex_aggregator": [
+      {
+        "transactionHash": "0x8f7d6df8be8d97c79c094f19485202a808b5b5a85d93d757e06889eec3f2942a",
+        "protocol": "1inch Router",
+        "protocolType": "dex_aggregator",
+        "decodedData": {
+          "user": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "amount": "1001000000"
+        },
+        "humanReadable": "An unformatted 'Interacted' event occurred on 1inch Router."
+      },
+      {
+        "transactionHash": "0x8f7d6df8be8d97c79c094f19485202a808b5b5a85d93d757e06889eec3f2942a",
+        "protocol": "ParaSwap Router",
+        "protocolType": "dex_aggregator",
+        "decodedData": {
+          "sender": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "srcToken": "0x000000000000000000000000000000000004c2e1",
+          "dstToken": "0x0000000000000000000000000000000000000006",
+          "dstReceiver": "0x1682ae6375c4e4a97e4b583bc394c861a46d8962",
+          "amount": "96",
+          "spentAmount": "132",
+          "returnAmount": "174406857903456150222284826759969315668"
+        },
+        "humanReadable": "Swapped 0.0000 ??? for 0.0000 ??? via ParaSwap Router"
+      },
+      {
+        "transactionHash": "0xd9f0bbed03b38c3d2ffaae0588d3ef7934da2267aa481a7cf23c111ca703ab2a",
+        "protocol": "Odos Router",
+        "protocolType": "dex_aggregator",
+        "decodedData": {
+          "sender": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "tokenIn": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "tokenOut": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "recipient": "0xbf0eccd64bb1b5ff949f55467e5bbe4376587c23",
+          "amountIn": "450000000",
+          "amountOut": "447917063",
+          "exchangeRatio": "450167866"
+        },
+        "humanReadable": "Swapped 450.0000 USDC for 447.9171 USDT via Odos Router"
+      }
+    ]
+  }
+}
