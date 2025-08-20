@@ -1,7 +1,3 @@
-Of course. Here is the updated `README.md` file with a new section included for running the test cases.
-
------
-
 # ⛓️ Universal Blockchain Event Log Decoder
 
 [](https://www.python.org/downloads/)
